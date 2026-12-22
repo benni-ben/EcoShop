@@ -15,7 +15,7 @@ Alternatively, you can use the default shop.yml, which will be auto-copied to th
 
 After this, players can run **/shop** to start buying!
 
-##Commands 
+## Commands 
 
 Below is a table with all of the commands, who can use it, and what it does (the pipe | seperates a command from an alternate command that does the same thing):
 
