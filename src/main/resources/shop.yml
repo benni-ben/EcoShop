@@ -1,0 +1,2131 @@
+# ============================================================
+# EcoShop item shop definition - Minecraft Java 26.2
+# Prices are balanced for Minecraft Java 26.2 based on rarity, difficulty, danger and time to obtain.
+# Ordinary item sell prices are generally 71% of buy prices (rounded to 2 decimals).
+# Craftable tools & armor (iron, copper, gold, diamond, netherite, turtle shell)
+# are priced at material cost minus 6% (x 0.94); netherite gear uses the full
+# recipe: base diamonds + 1 netherite ingot + 1 upgrade template.
+# Sticks are excluded, matching the diamond axe reference price of 987.
+# Refined metal ingots and cooked meats are priced at 1.5x their raw counterparts.
+# Golden apple buy and sell prices both exceed the $160 cost of its ingredients.
+# Enchanted books are intentionally non-sellable (sell: 0) to prevent shop resale exploits.
+# Material IDs target the Minecraft Java 26.2 / Paper 26.2 material registry.
+# Enchanted books use the plugin-supported enchant and level fields.
+#
+# Category 'slot' = position in the 54-slot main menu. The default layout
+# uses a padded grid: rows 2-5, four categories per row with a gap column
+# between neighbours (10,12,14,16 / 19,21,23,25 / 28,30,32,34 / 37,39,41,43).
+# The bottom row holds the player head (45), close button (49) and balance (53).
+# ============================================================
+categories:
+  terrain:
+    name: '&aStone & Terrain'
+    icon: GRASS_BLOCK
+    slot: 10
+    items:
+    - {material: ANDESITE, buy: 0.9, sell: 0.64}
+    - {material: COBBLESTONE, buy: 0.45, sell: 0.32}
+    - {material: DEEPSLATE, buy: 1.25, sell: 0.89}
+    - {material: DIORITE, buy: 0.9, sell: 0.64}
+    - {material: DIRT, buy: 0.5, sell: 0.36}
+    - {material: GRANITE, buy: 0.65, sell: 0.46}
+    - {material: GRAVEL, buy: 0.55, sell: 0.39}
+    - {material: GRASS_BLOCK, buy: 23, sell: 16.33}
+    - {material: RED_SAND, buy: 0.9, sell: 0.64}
+    - {material: SAND, buy: 0.6, sell: 0.43}
+    - {material: SANDSTONE, buy: 1.1, sell: 0.78}
+    - {material: STONE, buy: 0.9, sell: 0.64}
+    - {material: TUFF, buy: 0.9, sell: 0.64}
+  wood:
+    name: '&6Wood & Forestry'
+    icon: OAK_LOG
+    slot: 12
+    items:
+    - {material: ACACIA_LEAVES, buy: 0.3, sell: 0.21}
+    - {material: ACACIA_LOG, buy: 2, sell: 1.42}
+    - {material: ACACIA_SAPLING, buy: 6, sell: 4.26}
+    - {material: AZALEA_LEAVES, buy: 0.5, sell: 0.36}
+    - {material: BIRCH_LEAVES, buy: 0.3, sell: 0.21}
+    - {material: BIRCH_LOG, buy: 1.8, sell: 1.28}
+    - {material: BIRCH_SAPLING, buy: 4, sell: 2.84}
+    - {material: CHERRY_LEAVES, buy: 0.5, sell: 0.36}
+    - {material: CHERRY_LOG, buy: 3.2, sell: 2.27}
+    - {material: CHERRY_SAPLING, buy: 7, sell: 4.97}
+    - {material: DARK_OAK_LEAVES, buy: 0.35, sell: 0.25}
+    - {material: DARK_OAK_LOG, buy: 3.1, sell: 2.2}
+    - {material: DARK_OAK_SAPLING, buy: 5, sell: 3.55}
+    - {material: FLOWERING_AZALEA_LEAVES, buy: 0.8, sell: 0.57}
+    - {material: JUNGLE_LEAVES, buy: 0.35, sell: 0.25}
+    - {material: JUNGLE_LOG, buy: 2.4, sell: 1.7}
+    - {material: JUNGLE_SAPLING, buy: 5.6, sell: 3.98}
+    - {material: MANGROVE_LEAVES, buy: 0.4, sell: 0.28}
+    - {material: MANGROVE_LOG, buy: 5.8, sell: 4.12}
+    - {material: MANGROVE_PROPAGULE, buy: 11, sell: 7.81}
+    - {material: OAK_LEAVES, buy: 0.3, sell: 0.21}
+    - {material: OAK_LOG, buy: 1.8, sell: 1.28}
+    - {material: OAK_SAPLING, buy: 3, sell: 2.13}
+    - {material: PALE_OAK_LEAVES, buy: 0.65, sell: 0.46}
+    - {material: PALE_OAK_LOG, buy: 6, sell: 4.26}
+    - {material: PALE_OAK_SAPLING, buy: 7, sell: 4.97}
+    - {material: SPRUCE_LEAVES, buy: 0.3, sell: 0.21}
+    - {material: SPRUCE_LOG, buy: 1.9, sell: 1.35}
+    - {material: SPRUCE_SAPLING, buy: 5, sell: 3.55}
+    - {material: STICK, buy: 0.1, sell: 0}
+  ores:
+    name: '&bOres, Metals & Minerals'
+    icon: DIAMOND
+    slot: 14
+    items:
+    - {material: AMETHYST_SHARD, buy: 12, sell: 8.52}
+    - {material: AMETHYST_BLOCK, buy: 48, sell: 34.08}
+    - {material: ANCIENT_DEBRIS, buy: 850, sell: 603.5}
+    - {material: CHARCOAL, buy: 2.5, sell: 1.78}
+    - {material: CINNABAR, buy: 11, sell: 7.81}
+    - {material: COAL, buy: 4, sell: 2.84}
+    - {material: COPPER_INGOT, buy: 5, sell: 4.12}
+    - {material: DIAMOND, buy: 288, sell: 204.48}
+    - {material: EMERALD, buy: 60, sell: 42.6}
+    - {material: GOLD_INGOT, buy: 16, sell: 11.96}
+    - {material: IRON_INGOT, buy: 12.25, sell: 8.88}
+    - {material: NETHERITE_INGOT, buy: 3250, sell: 2307.5}
+    - {material: NETHERITE_SCRAP, buy: 1000, sell: 710}
+    - {material: POTENT_SULFUR, buy: 40, sell: 30.45}
+    - {material: QUARTZ, buy: 8, sell: 5.68}
+    - {material: RAW_COPPER, buy: 3, sell: 2.13}
+    - {material: RAW_GOLD, buy: 13, sell: 9.23}
+    - {material: RAW_IRON, buy: 10.5, sell: 6.9}
+    - {material: REDSTONE, buy: 4, sell: 2.84}
+    - {material: SULFUR, buy: 10.9, sell: 7.74}
+  crafting:
+    name: '&dCrafting Materials'
+    icon: BRICK
+    slot: 16
+    items:
+    - {material: BLAZE_POWDER, buy: 11, sell: 7.81}
+    - {material: BRICK, buy: 2.85, sell: 2.02}
+    - {material: BRICKS, buy: 11.4, sell: 8.09}
+    - {material: CLAY_BALL, buy: 1.05, sell: 0.75}
+    - {material: DRIED_KELP_BLOCK, buy: 3, sell: 2.13}
+    - {material: ENDER_EYE, buy: 25, sell: 17.75}
+    - {material: FLOWER_POT, buy: 3.5, sell: 2.49}
+    - {material: GLASS, buy: 0.9, sell: 0.64}
+    - {material: GLASS_BOTTLE, buy: 1.5, sell: 1.07}
+    - {material: NETHER_BRICK, buy: 2.5, sell: 1.78}
+    - {material: NETHER_BRICKS, buy: 8.5, sell: 6.04}
+    - {material: PAPER, buy: 0.65, sell: 0.46}
+    - {material: SLIME_BLOCK, buy: 65, sell: 46.15}
+    - {material: SMOOTH_STONE, buy: 1, sell: 0.71}
+    - {material: STONE_BRICKS, buy: 1.6, sell: 1.14}
+  farming:
+    name: '&eFarming & Crops'
+    icon: WHEAT
+    slot: 19
+    items:
+    - {material: APPLE, buy: 4, sell: 2.84}
+    - {material: BEETROOT, buy: 2, sell: 1.42}
+    - {material: BEETROOT_SEEDS, buy: 0.45, sell: 0.32}
+    - {material: BONE_MEAL, buy: 0.3, sell: 0.21}
+    - {material: CARROT, buy: 2.2, sell: 1.56}
+    - {material: COCOA_BEANS, buy: 2, sell: 1.42}
+    - {material: EGG, buy: 1.5, sell: 1.07}
+    - {material: GLOW_BERRIES, buy: 1.8, sell: 1.28}
+    - {material: HAY_BLOCK, buy: 16.21, sell: 11.51}
+    - {material: KELP, buy: 0.2, sell: 0.14}
+    - {material: MELON, buy: 4, sell: 0}
+    - {material: MELON_SEEDS, buy: 0.6, sell: 0}
+    - {material: MELON_SLICE, buy: 0.45, sell: 0}
+    - {material: NETHER_WART, buy: 3.5, sell: 2.49}
+    - {material: POTATO, buy: 2.9, sell: 2.06}
+    - {material: PUMPKIN, buy: 2.5, sell: 1.78}
+    - {material: PUMPKIN_SEEDS, buy: 0.6, sell: 0.43}
+    - {material: SUGAR, buy: 0.99, sell: 0.70}
+    - {material: SUGAR_CANE, buy: 2.5, sell: 1.78}
+    - {material: SWEET_BERRIES, buy: 1.25, sell: 0.89}
+    - {material: WHEAT, buy: 1.8, sell: 1.28}
+    - {material: WHEAT_SEEDS, buy: 0.45, sell: 0.32}
+  food:
+    name: '&cFood & Cooking'
+    icon: COOKED_BEEF
+    slot: 21
+    items:
+    - {material: BAKED_POTATO, buy: 1.7, sell: 1.21}
+    - {material: BEEF, buy: 3.8, sell: 2.7}
+    - {material: BREAD, buy: 4.8, sell: 3.41}
+    - {material: CHICKEN, buy: 2.6, sell: 1.85}
+    - {material: COD, buy: 2.6, sell: 1.85}
+    - {material: COOKED_BEEF, buy: 4.9, sell: 3.48}
+    - {material: COOKED_CHICKEN, buy: 4.9, sell: 3.48}
+    - {material: COOKED_COD, buy: 4.9, sell: 3.48}
+    - {material: COOKED_MUTTON, buy: 4.9, sell: 3.48}
+    - {material: COOKED_PORKCHOP, buy: 4.9, sell: 3.48}
+    - {material: COOKED_SALMON, buy: 4.9, sell: 3.48}
+    - {material: DRIED_KELP, buy: 0.3, sell: 0.21}
+    - {material: GOLDEN_APPLE, buy: 240, sell: 170.4}
+    - {material: MUTTON, buy: 3.2, sell: 2.27}
+    - {material: PORKCHOP, buy: 3.8, sell: 2.7}
+    - {material: SALMON, buy: 3.2, sell: 2.27}
+  common_mobs:
+    name: '&4Common Mob Drops'
+    icon: BONE
+    slot: 23
+    items:
+    - {material: BONE, buy: 2.5, sell: 1.78}
+    - {material: FEATHER, buy: 1.2, sell: 0.85}
+    - {material: GLOW_INK_SAC, buy: 15, sell: 10.65}
+    - {material: GUNPOWDER, buy: 6, sell: 4.26}
+    - {material: INK_SAC, buy: 5, sell: 3.55}
+    - {material: LEATHER, buy: 5, sell: 3.55}
+    - {material: RABBIT_HIDE, buy: 4, sell: 2.84}
+    - {material: ROTTEN_FLESH, buy: 0.65, sell: 0.46}
+    - {material: SLIME_BALL, buy: 9, sell: 6.39}
+    - {material: SPIDER_EYE, buy: 5, sell: 3.55}
+    - {material: STRING, buy: 3.5, sell: 2.49}
+  rare_mobs:
+    name: '&5Rare Drops & Collectibles'
+    icon: WITHER_SKELETON_SKULL
+    slot: 25
+    items:
+    - {material: ARMADILLO_SCUTE, buy: 30, sell: 21.3}
+    - {material: BLAZE_ROD, buy: 20, sell: 14.2}
+    - {material: BREEZE_ROD, buy: 30, sell: 21.3}
+    - {material: DRAGON_BREATH, buy: 85, sell: 60.35}
+    - {material: ENDER_PEARL, buy: 12, sell: 8.52}
+    - {material: GHAST_TEAR, buy: 55, sell: 39.05}
+    - {material: GOAT_HORN, buy: 65, sell: 46.15}
+    - {material: MAGMA_CREAM, buy: 15, sell: 10.65}
+    - {material: MUSIC_DISC_BOUNCE, buy: 690, sell: 489.9}
+    - {material: NETHER_STAR, buy: 4444, sell: 3155.24}
+    - {material: OMINOUS_BOTTLE, buy: 35, sell: 24.85}
+    - {material: PHANTOM_MEMBRANE, buy: 20, sell: 14.2}
+    - {material: RABBIT_FOOT, buy: 28, sell: 19.88}
+    - {material: SULFUR_CUBE_BUCKET, buy: 180, sell: 127.8}
+    - {material: SULFUR_CUBE_SPAWN_EGG, buy: 900, sell: 639}
+    - {material: TOTEM_OF_UNDYING, buy: 6000, sell: 0}
+    - {material: TRIDENT, buy: 2000, sell: 1420}
+    - {material: TURTLE_SCUTE, buy: 45, sell: 31.95}
+    - {material: WIND_CHARGE, buy: 14, sell: 9.94}
+    - {material: WITHER_SKELETON_SKULL, buy: 900, sell: 639}
+  enchanting:
+    name: '&dEnchanting & XP'
+    icon: ENCHANTING_TABLE
+    slot: 28
+    items:
+    - {material: ANVIL, buy: 325, sell: 230.75}
+    - {material: BOOK, buy: 6, sell: 4.26}
+    - {material: BOOKSHELF, buy: 20, sell: 14.2}
+    - {material: CHIPPED_ANVIL, buy: 250, sell: 177.5}
+    - {material: DAMAGED_ANVIL, buy: 175, sell: 124.25}
+    - {material: ENCHANTING_TABLE, buy: 757.64, sell: 537.92}
+    - {material: EXPERIENCE_BOTTLE, buy: 32, sell: 22.72}
+    - {material: GRINDSTONE, buy: 23, sell: 16.33}
+    - {material: LAPIS_LAZULI, buy: 18, sell: 12.78}
+    - {material: ENCHANTED_BOOK, enchant: aqua_affinity, level: 1, buy: 800, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: bane_of_arthropods, level: 1, buy: 450, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: bane_of_arthropods, level: 2, buy: 1200, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: bane_of_arthropods, level: 3, buy: 2500, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: bane_of_arthropods, level: 4, buy: 3950, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: bane_of_arthropods, level: 5, buy: 5100, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: binding_curse, level: 1, buy: 69, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: blast_protection, level: 1, buy: 550, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: blast_protection, level: 2, buy: 1650, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: blast_protection, level: 3, buy: 3280, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: blast_protection, level: 4, buy: 4372, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: breach, level: 1, buy: 1600, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: breach, level: 2, buy: 3285, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: breach, level: 3, buy: 4750, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: breach, level: 4, buy: 5930, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: channeling, level: 1, buy: 3400, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: density, level: 1, buy: 1050, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: density, level: 2, buy: 2200, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: density, level: 3, buy: 3582, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: density, level: 4, buy: 4275, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: density, level: 5, buy: 5265, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: depth_strider, level: 1, buy: 800, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: depth_strider, level: 2, buy: 1850, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: depth_strider, level: 3, buy: 2700, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: efficiency, level: 1, buy: 750, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: efficiency, level: 2, buy: 2250, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: efficiency, level: 3, buy: 5250, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: efficiency, level: 4, buy: 6406, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: efficiency, level: 5, buy: 8200, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: feather_falling, level: 1, buy: 800, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: feather_falling, level: 2, buy: 2222, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: feather_falling, level: 3, buy: 5400, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: feather_falling, level: 4, buy: 6700, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: fire_aspect, level: 1, buy: 950, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: fire_aspect, level: 2, buy: 2850, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: fire_protection, level: 1, buy: 550, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: fire_protection, level: 2, buy: 1650, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: fire_protection, level: 3, buy: 3850, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: fire_protection, level: 4, buy: 5333, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: flame, level: 1, buy: 2200, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: fortune, level: 1, buy: 1850, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: fortune, level: 2, buy: 5495, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: fortune, level: 3, buy: 11850, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: frost_walker, level: 1, buy: 1800, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: frost_walker, level: 2, buy: 3050, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: impaling, level: 1, buy: 650, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: impaling, level: 2, buy: 2357, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: impaling, level: 3, buy: 3828, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: impaling, level: 4, buy: 4873, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: impaling, level: 5, buy: 5400, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: infinity, level: 1, buy: 5871, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: knockback, level: 1, buy: 1200, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: knockback, level: 2, buy: 2500, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: looting, level: 1, buy: 2350, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: looting, level: 2, buy: 5050, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: looting, level: 3, buy: 8590, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: loyalty, level: 1, buy: 750, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: loyalty, level: 2, buy: 2250, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: loyalty, level: 3, buy: 3828, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: luck_of_the_sea, level: 1, buy: 800, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: luck_of_the_sea, level: 2, buy: 2400, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: luck_of_the_sea, level: 3, buy: 4182, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: lunge, level: 1, buy: 1600, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: lunge, level: 2, buy: 3102, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: lunge, level: 3, buy: 4928, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: lure, level: 1, buy: 600, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: lure, level: 2, buy: 1800, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: lure, level: 3, buy: 3800, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: mending, level: 1, buy: 5380, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: multishot, level: 1, buy: 2200, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: piercing, level: 1, buy: 550, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: piercing, level: 2, buy: 1650, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: piercing, level: 3, buy: 3850, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: piercing, level: 4, buy: 5200, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: power, level: 1, buy: 700, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: power, level: 2, buy: 2100, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: power, level: 3, buy: 4730, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: power, level: 4, buy: 5800, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: power, level: 5, buy: 7285, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: projectile_protection, level: 1, buy: 500, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: projectile_protection, level: 2, buy: 1500, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: projectile_protection, level: 3, buy: 2849, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: projectile_protection, level: 4, buy: 4200, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: protection, level: 1, buy: 900, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: protection, level: 2, buy: 2700, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: protection, level: 3, buy: 3592, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: protection, level: 4, buy: 5729, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: punch, level: 1, buy: 550, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: punch, level: 2, buy: 1650, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: quick_charge, level: 1, buy: 650, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: quick_charge, level: 2, buy: 1950, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: quick_charge, level: 3, buy: 3999, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: respiration, level: 1, buy: 800, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: respiration, level: 2, buy: 2400, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: respiration, level: 3, buy: 4242, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: riptide, level: 1, buy: 950, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: riptide, level: 2, buy: 2850, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: riptide, level: 3, buy: 4105, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: sharpness, level: 1, buy: 900, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: sharpness, level: 2, buy: 2730, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: sharpness, level: 3, buy: 4832, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: sharpness, level: 4, buy: 5800, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: sharpness, level: 5, buy: 6950, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: silk_touch, level: 1, buy: 3292, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: smite, level: 1, buy: 750, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: smite, level: 2, buy: 2250, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: smite, level: 3, buy: 3820, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: smite, level: 4, buy: 4200, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: smite, level: 5, buy: 5100, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: soul_speed, level: 1, buy: 1750, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: soul_speed, level: 2, buy: 3211, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: soul_speed, level: 3, buy: 4455, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: sweeping_edge, level: 1, buy: 850, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: sweeping_edge, level: 2, buy: 2550, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: sweeping_edge, level: 3, buy: 5210, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: swift_sneak, level: 1, buy: 2318, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: swift_sneak, level: 2, buy: 3274, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: swift_sneak, level: 3, buy: 4261, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: thorns, level: 1, buy: 950, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: thorns, level: 2, buy: 2850, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: thorns, level: 3, buy: 3870, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: unbreaking, level: 1, buy: 1100, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: unbreaking, level: 2, buy: 3300, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: unbreaking, level: 3, buy: 4120, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: vanishing_curse, level: 1, buy: 50, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: wind_burst, level: 1, buy: 2010, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: wind_burst, level: 2, buy: 4020, sell: 0}
+    - {material: ENCHANTED_BOOK, enchant: wind_burst, level: 3, buy: 5102, sell: 0}
+  nether:
+    name: '&5Nether Resources'
+    icon: NETHERRACK
+    slot: 30
+    items:
+    - {material: BASALT, buy: 3, sell: 2.13}
+    - {material: BLACKSTONE, buy: 3.5, sell: 2.49}
+    - {material: CRIMSON_FUNGUS, buy: 2.5, sell: 1.78}
+    - {material: CRIMSON_NYLIUM, buy: 5, sell: 3.55}
+    - {material: CRYING_OBSIDIAN, buy: 45, sell: 31.95}
+    - {material: GILDED_BLACKSTONE, buy: 18, sell: 12.78}
+    - {material: MAGMA_BLOCK, buy: 5, sell: 3.55}
+    - {material: NETHERRACK, buy: 0.4, sell: 0.28}
+    - {material: NETHER_SPROUTS, buy: 1.5, sell: 1.07}
+    - {material: NETHER_WART_BLOCK, buy: 7, sell: 4.97}
+    - {material: OBSIDIAN, buy: 25, sell: 17.75}
+    - {material: QUARTZ_BLOCK, buy: 28, sell: 19.88}
+    - {material: SHROOMLIGHT, buy: 16, sell: 11.36}
+    - {material: SOUL_SAND, buy: 3, sell: 2.13}
+    - {material: WARPED_FUNGUS, buy: 2.5, sell: 1.78}
+    - {material: WARPED_NYLIUM, buy: 5, sell: 3.55}
+  redstone:
+    name: '&3Redstone & Automation'
+    icon: PISTON
+    slot: 32
+    items:
+    - {material: BARREL, buy: 9, sell: 6.39}
+    - {material: BUCKET, buy: 31, sell: 22.01}
+    - {material: CHEST, buy: 10, sell: 7.1}
+    - {material: COMPARATOR, buy: 18, sell: 12.78}
+    - {material: DAYLIGHT_DETECTOR, buy: 22, sell: 15.62}
+    - {material: DISPENSER, buy: 20, sell: 14.2}
+    - {material: DROPPER, buy: 9, sell: 6.39}
+    - {material: HOPPER, buy: 50, sell: 35.5}
+    - {material: LEVER, buy: 0.75, sell: 0.53}
+    - {material: NOTE_BLOCK, buy: 30, sell: 21.3}
+    - {material: OBSERVER, buy: 12, sell: 8.52}
+    - {material: PISTON, buy: 18, sell: 12.78}
+    - {material: POWERED_RAIL, buy: 7.5, sell: 5.33}
+    - {material: RAIL, buy: 2, sell: 1.42}
+    - {material: REDSTONE_BLOCK, buy: 99, sell: 25.56}
+    - {material: REDSTONE_LAMP, buy: 20, sell: 14.2}
+    - {material: REDSTONE_TORCH, buy: 3, sell: 2.13}
+    - {material: REPEATER, buy: 14, sell: 9.94}
+    - {material: STICKY_PISTON, buy: 25, sell: 17.75}
+    - {material: TARGET, buy: 16, sell: 11.36}
+    - {material: TNT, buy: 25, sell: 17.75}
+    - {material: TRIPWIRE_HOOK, buy: 5, sell: 3.55}
+  gear:
+    name: '&fTools, Weapons & Armor'
+    icon: DIAMOND_PICKAXE
+    slot: 34
+    items:
+    - {material: BOW, buy: 6, sell: 4.26}
+    - {material: COPPER_AXE, buy: 12.69, sell: 9.01}
+    - {material: COPPER_BOOTS, buy: 16.92, sell: 12.01}
+    - {material: COPPER_CHESTPLATE, buy: 33.84, sell: 24.03}
+    - {material: COPPER_HELMET, buy: 21.15, sell: 15.02}
+    - {material: COPPER_HOE, buy: 8.46, sell: 6.01}
+    - {material: COPPER_LEGGINGS, buy: 29.61, sell: 21.02}
+    - {material: COPPER_PICKAXE, buy: 12.69, sell: 9.01}
+    - {material: COPPER_SHOVEL, buy: 4.23, sell: 3}
+    - {material: COPPER_SWORD, buy: 8.46, sell: 6.01}
+    - {material: CROSSBOW, buy: 85, sell: 60.35}
+    - {material: CHAINMAIL_BOOTS, buy: 51, sell: 36.21}
+    - {material: CHAINMAIL_CHESTPLATE, buy: 63, sell: 44.73}
+    - {material: CHAINMAIL_HELMET, buy: 51, sell: 36.21}
+    - {material: CHAINMAIL_LEGGINGS, buy: 60, sell: 42.6}
+    - {material: DIAMOND_AXE, buy: 987, sell: 700.77}
+    - {material: DIAMOND_BOOTS, buy: 1316, sell: 934.36}
+    - {material: DIAMOND_CHESTPLATE, buy: 2632, sell: 1868.72}
+    - {material: DIAMOND_HELMET, buy: 1645, sell: 1167.95}
+    - {material: DIAMOND_HOE, buy: 658, sell: 467.18}
+    - {material: DIAMOND_LEGGINGS, buy: 2303, sell: 1635.13}
+    - {material: DIAMOND_PICKAXE, buy: 987, sell: 700.77}
+    - {material: DIAMOND_SHOVEL, buy: 329, sell: 233.59}
+    - {material: DIAMOND_SWORD, buy: 658, sell: 467.18}
+    - {material: FISHING_ROD, buy: 6, sell: 4.26}
+    - {material: FLINT_AND_STEEL, buy: 18, sell: 12.78}
+    - {material: GOLDEN_AXE, buy: 54.99, sell: 39.04}
+    - {material: GOLDEN_BOOTS, buy: 73.32, sell: 52.06}
+    - {material: GOLDEN_CHESTPLATE, buy: 146.64, sell: 104.11}
+    - {material: GOLDEN_HELMET, buy: 91.65, sell: 65.07}
+    - {material: GOLDEN_HOE, buy: 36.66, sell: 26.03}
+    - {material: GOLDEN_LEGGINGS, buy: 128.31, sell: 91.1}
+    - {material: GOLDEN_PICKAXE, buy: 54.99, sell: 39.04}
+    - {material: GOLDEN_SHOVEL, buy: 18.33, sell: 13.01}
+    - {material: GOLDEN_SWORD, buy: 36.66, sell: 26.03}
+    - {material: IRON_AXE, buy: 40.19, sell: 28.53}
+    - {material: IRON_BOOTS, buy: 53.58, sell: 38.04}
+    - {material: IRON_CHESTPLATE, buy: 107.16, sell: 76.08}
+    - {material: IRON_HELMET, buy: 66.98, sell: 47.56}
+    - {material: IRON_HOE, buy: 26.79, sell: 19.02}
+    - {material: IRON_LEGGINGS, buy: 93.77, sell: 66.58}
+    - {material: IRON_PICKAXE, buy: 40.19, sell: 28.53}
+    - {material: IRON_SHOVEL, buy: 13.4, sell: 9.51}
+    - {material: IRON_SWORD, buy: 26.79, sell: 19.02}
+    - {material: NETHERITE_AXE, buy: 4587.2, sell: 3256.91}
+    - {material: NETHERITE_BOOTS, buy: 4916.2, sell: 3490.5}
+    - {material: NETHERITE_CHESTPLATE, buy: 6232.2, sell: 4424.86}
+    - {material: NETHERITE_HELMET, buy: 5245.2, sell: 3724.09}
+    - {material: NETHERITE_HOE, buy: 4258.2, sell: 3023.32}
+    - {material: NETHERITE_LEGGINGS, buy: 5903.2, sell: 4191.27}
+    - {material: NETHERITE_PICKAXE, buy: 4587.2, sell: 3256.91}
+    - {material: NETHERITE_SHOVEL, buy: 3929.2, sell: 2789.73}
+    - {material: NETHERITE_SWORD, buy: 4258.2, sell: 3023.32}
+    - {material: NETHERITE_UPGRADE_SMITHING_TEMPLATE, buy: 580, sell: 411.8}
+    - {material: SHEARS, buy: 18, sell: 12.78}
+    - {material: SHIELD, buy: 13, sell: 9.23}
+    - {material: TURTLE_HELMET, buy: 488, sell: 346.48}
+  nature:
+    name: '&aPlants & Nature'
+    icon: POPPY
+    slot: 37
+    items:
+    - {material: ALLIUM, buy: 1.2, sell: 0.85}
+    - {material: AZALEA, buy: 1.5, sell: 1.07}
+    - {material: AZURE_BLUET, buy: 0.8, sell: 0.57}
+    - {material: BAMBOO, buy: 0.4, sell: 0.2}
+    - {material: BIG_DRIPLEAF, buy: 2, sell: 1.42}
+    - {material: BLUE_ORCHID, buy: 1.2, sell: 0.85}
+    - {material: BROWN_MUSHROOM, buy: 1.2, sell: 0.85}
+    - {material: CACTUS, buy: 1.4, sell: 0.99}
+    - {material: CORNFLOWER, buy: 0.8, sell: 0.57}
+    - {material: DANDELION, buy: 0.65, sell: 0.46}
+    - {material: DEAD_BUSH, buy: 0.5, sell: 0.36}
+    - {material: FERN, buy: 0.35, sell: 0.25}
+    - {material: FLOWERING_AZALEA, buy: 2.2, sell: 1.56}
+    - {material: GLOW_LICHEN, buy: 0.9, sell: 0.64}
+    - {material: HANGING_ROOTS, buy: 0.8, sell: 0.57}
+    - {material: LARGE_FERN, buy: 0.65, sell: 0.46}
+    - {material: LILAC, buy: 1.5, sell: 1.07}
+    - {material: LILY_OF_THE_VALLEY, buy: 1.4, sell: 0.99}
+    - {material: LILY_PAD, buy: 2, sell: 1.42}
+    - {material: MOSS_BLOCK, buy: 1.8, sell: 1.28}
+    - {material: ORANGE_TULIP, buy: 0.8, sell: 0.57}
+    - {material: OXEYE_DAISY, buy: 0.8, sell: 0.57}
+    - {material: PEONY, buy: 1.5, sell: 1.07}
+    - {material: PINK_PETALS, buy: 0.8, sell: 0.57}
+    - {material: PINK_TULIP, buy: 0.8, sell: 0.57}
+    - {material: PITCHER_PLANT, buy: 30, sell: 21.3}
+    - {material: PITCHER_POD, buy: 20, sell: 14.2}
+    - {material: POPPY, buy: 0.65, sell: 0.46}
+    - {material: RED_MUSHROOM, buy: 1.2, sell: 0.85}
+    - {material: RED_TULIP, buy: 0.8, sell: 0.57}
+    - {material: ROSE_BUSH, buy: 1.5, sell: 1.07}
+    - {material: SHORT_GRASS, buy: 0.25, sell: 0.18}
+    - {material: SMALL_DRIPLEAF, buy: 1.4, sell: 0.99}
+    - {material: SPORE_BLOSSOM, buy: 10, sell: 7.1}
+    - {material: SUNFLOWER, buy: 1.5, sell: 1.07}
+    - {material: TORCHFLOWER, buy: 30, sell: 21.3}
+    - {material: TORCHFLOWER_SEEDS, buy: 20, sell: 14.2}
+    - {material: TWISTING_VINES, buy: 1.2, sell: 0.85}
+    - {material: VINE, buy: 0.6, sell: 0.43}
+    - {material: WEEPING_VINES, buy: 1.2, sell: 0.85}
+    - {material: WHITE_TULIP, buy: 0.8, sell: 0.57}
+    - {material: WITHER_ROSE, buy: 15, sell: 10.65}
+  end:
+    name: '&5End & Shulker Loot'
+    icon: END_STONE
+    slot: 39
+    items:
+    - {material: CHORUS_FRUIT, buy: 3, sell: 2.13}
+    - {material: ELYTRA, buy: 30000, sell: 10000}
+    - {material: END_STONE, buy: 4, sell: 2.84}
+    - {material: END_STONE_BRICKS, buy: 5, sell: 3.55}
+    - {material: POPPED_CHORUS_FRUIT, buy: 3.5, sell: 2.49}
+    - {material: PURPUR_BLOCK, buy: 2.75, sell: 1.95}
+    - {material: SHULKER_BOX, buy: 600, sell: 426}
+    - {material: SHULKER_SHELL, buy: 555, sell: 394.05}
+  aquatic:
+    name: '&9Ocean & Aquatic'
+    icon: PRISMARINE_SHARD
+    slot: 41
+    items:
+    - {material: BRAIN_CORAL, buy: 3, sell: 2.13}
+    - {material: BRAIN_CORAL_BLOCK, buy: 12, sell: 8.52}
+    - {material: BUBBLE_CORAL, buy: 3, sell: 2.13}
+    - {material: BUBBLE_CORAL_BLOCK, buy: 12, sell: 8.52}
+    - {material: DARK_PRISMARINE, buy: 69, sell: 48.99}
+    - {material: FIRE_CORAL, buy: 3, sell: 2.13}
+    - {material: FIRE_CORAL_BLOCK, buy: 12, sell: 8.52}
+    - {material: HEART_OF_THE_SEA, buy: 500, sell: 355}
+    - {material: HORN_CORAL, buy: 3, sell: 2.13}
+    - {material: HORN_CORAL_BLOCK, buy: 12, sell: 8.52}
+    - {material: NAUTILUS_SHELL, buy: 40, sell: 28.4}
+    - {material: PRISMARINE, buy: 50, sell: 35.5}
+    - {material: PRISMARINE_BRICKS, buy: 60, sell: 42.6}
+    - {material: PRISMARINE_CRYSTALS, buy: 10, sell: 5}
+    - {material: PRISMARINE_SHARD, buy: 10, sell: 5}
+    - {material: SEA_LANTERN, buy: 70, sell: 50.41}
+    - {material: SEA_PICKLE, buy: 2.5, sell: 1.78}
+    - {material: SPONGE, buy: 65, sell: 46.15}
+    - {material: TUBE_CORAL, buy: 3, sell: 2.13}
+    - {material: TUBE_CORAL_BLOCK, buy: 12, sell: 8.52}
+  building:
+    name: '&bBuilding & Decorative Blocks'
+    icon: WHITE_CONCRETE
+    slot: 43
+    items:
+    - {material: BLACK_CONCRETE, buy: 1.5, sell: 1.07}
+    - {material: BLACK_CONCRETE_POWDER, buy: 1.8, sell: 1.28}
+    - {material: BLACK_GLAZED_TERRACOTTA, buy: 4, sell: 2.84}
+    - {material: BLACK_TERRACOTTA, buy: 3, sell: 2.13}
+    - {material: BLACK_WOOL, buy: 5, sell: 3.55}
+    - {material: BLUE_CONCRETE, buy: 1.5, sell: 1.07}
+    - {material: BLUE_CONCRETE_POWDER, buy: 1.8, sell: 1.28}
+    - {material: BLUE_GLAZED_TERRACOTTA, buy: 4, sell: 2.84}
+    - {material: BLUE_TERRACOTTA, buy: 3, sell: 2.13}
+    - {material: BLUE_WOOL, buy: 5, sell: 3.55}
+    - {material: BROWN_CONCRETE, buy: 1.5, sell: 1.07}
+    - {material: BROWN_CONCRETE_POWDER, buy: 1.8, sell: 1.28}
+    - {material: BROWN_GLAZED_TERRACOTTA, buy: 4, sell: 2.84}
+    - {material: BROWN_TERRACOTTA, buy: 3, sell: 2.13}
+    - {material: BROWN_WOOL, buy: 5, sell: 3.55}
+    - {material: CHISELED_CINNABAR, buy: 35, sell: 24.85}
+    - {material: CHISELED_SULFUR, buy: 32, sell: 22.72}
+    - {material: CINNABAR_BRICKS, buy: 28, sell: 19.88}
+    - {material: CINNABAR_BRICK_SLAB, buy: 15, sell: 10.65}
+    - {material: CINNABAR_BRICK_STAIRS, buy: 21, sell: 14.91}
+    - {material: CINNABAR_BRICK_WALL, buy: 15, sell: 10.65}
+    - {material: CINNABAR_SLAB, buy: 14, sell: 9.94}
+    - {material: CINNABAR_STAIRS, buy: 19, sell: 13.49}
+    - {material: CINNABAR_WALL, buy: 14, sell: 9.94}
+    - {material: CYAN_CONCRETE, buy: 1.5, sell: 1.07}
+    - {material: CYAN_CONCRETE_POWDER, buy: 1.8, sell: 1.28}
+    - {material: CYAN_GLAZED_TERRACOTTA, buy: 4, sell: 2.84}
+    - {material: CYAN_TERRACOTTA, buy: 3, sell: 2.13}
+    - {material: CYAN_WOOL, buy: 5, sell: 3.55}
+    - {material: GRAY_CONCRETE, buy: 1.5, sell: 1.07}
+    - {material: GRAY_CONCRETE_POWDER, buy: 1.8, sell: 1.28}
+    - {material: GRAY_GLAZED_TERRACOTTA, buy: 4, sell: 2.84}
+    - {material: GRAY_TERRACOTTA, buy: 3, sell: 2.13}
+    - {material: GRAY_WOOL, buy: 5, sell: 3.55}
+    - {material: GREEN_CONCRETE, buy: 1.5, sell: 1.07}
+    - {material: GREEN_CONCRETE_POWDER, buy: 1.8, sell: 1.28}
+    - {material: GREEN_GLAZED_TERRACOTTA, buy: 4, sell: 2.84}
+    - {material: GREEN_TERRACOTTA, buy: 3, sell: 2.13}
+    - {material: GREEN_WOOL, buy: 5, sell: 3.55}
+    - {material: LIGHT_BLUE_CONCRETE, buy: 1.5, sell: 1.07}
+    - {material: LIGHT_BLUE_CONCRETE_POWDER, buy: 1.8, sell: 1.28}
+    - {material: LIGHT_BLUE_GLAZED_TERRACOTTA, buy: 4, sell: 2.84}
+    - {material: LIGHT_BLUE_TERRACOTTA, buy: 3, sell: 2.13}
+    - {material: LIGHT_BLUE_WOOL, buy: 5, sell: 3.55}
+    - {material: LIGHT_GRAY_CONCRETE, buy: 1.5, sell: 1.07}
+    - {material: LIGHT_GRAY_CONCRETE_POWDER, buy: 1.8, sell: 1.28}
+    - {material: LIGHT_GRAY_GLAZED_TERRACOTTA, buy: 4, sell: 2.84}
+    - {material: LIGHT_GRAY_TERRACOTTA, buy: 3, sell: 2.13}
+    - {material: LIGHT_GRAY_WOOL, buy: 5, sell: 3.55}
+    - {material: LIME_CONCRETE, buy: 1.5, sell: 1.07}
+    - {material: LIME_CONCRETE_POWDER, buy: 1.8, sell: 1.28}
+    - {material: LIME_GLAZED_TERRACOTTA, buy: 4, sell: 2.84}
+    - {material: LIME_TERRACOTTA, buy: 3, sell: 2.13}
+    - {material: LIME_WOOL, buy: 5, sell: 3.55}
+    - {material: MAGENTA_CONCRETE, buy: 1.5, sell: 1.07}
+    - {material: MAGENTA_CONCRETE_POWDER, buy: 1.8, sell: 1.28}
+    - {material: MAGENTA_GLAZED_TERRACOTTA, buy: 4, sell: 2.84}
+    - {material: MAGENTA_TERRACOTTA, buy: 3, sell: 2.13}
+    - {material: MAGENTA_WOOL, buy: 5, sell: 3.55}
+    - {material: ORANGE_CONCRETE, buy: 1.5, sell: 1.07}
+    - {material: ORANGE_CONCRETE_POWDER, buy: 1.8, sell: 1.28}
+    - {material: ORANGE_GLAZED_TERRACOTTA, buy: 4, sell: 2.84}
+    - {material: ORANGE_TERRACOTTA, buy: 3, sell: 2.13}
+    - {material: ORANGE_WOOL, buy: 5, sell: 3.55}
+    - {material: PINK_CONCRETE, buy: 1.5, sell: 1.07}
+    - {material: PINK_CONCRETE_POWDER, buy: 1.8, sell: 1.28}
+    - {material: PINK_GLAZED_TERRACOTTA, buy: 4, sell: 2.84}
+    - {material: PINK_TERRACOTTA, buy: 3, sell: 2.13}
+    - {material: PINK_WOOL, buy: 5, sell: 3.55}
+    - {material: POLISHED_CINNABAR, buy: 28, sell: 19.88}
+    - {material: POLISHED_CINNABAR_SLAB, buy: 14, sell: 9.94}
+    - {material: POLISHED_CINNABAR_STAIRS, buy: 19, sell: 13.49}
+    - {material: POLISHED_CINNABAR_WALL, buy: 14, sell: 9.94}
+    - {material: POLISHED_SULFUR, buy: 26, sell: 18.46}
+    - {material: POLISHED_SULFUR_SLAB, buy: 13, sell: 9.23}
+    - {material: POLISHED_SULFUR_STAIRS, buy: 18, sell: 12.78}
+    - {material: POLISHED_SULFUR_WALL, buy: 13, sell: 9.23}
+    - {material: PURPLE_CONCRETE, buy: 1.5, sell: 1.07}
+    - {material: PURPLE_CONCRETE_POWDER, buy: 1.8, sell: 1.28}
+    - {material: PURPLE_GLAZED_TERRACOTTA, buy: 4, sell: 2.84}
+    - {material: PURPLE_TERRACOTTA, buy: 3, sell: 2.13}
+    - {material: PURPLE_WOOL, buy: 5, sell: 3.55}
+    - {material: RED_CONCRETE, buy: 1.5, sell: 1.07}
+    - {material: RED_CONCRETE_POWDER, buy: 1.8, sell: 1.28}
+    - {material: RED_GLAZED_TERRACOTTA, buy: 4, sell: 2.84}
+    - {material: RED_TERRACOTTA, buy: 3, sell: 2.13}
+    - {material: RED_WOOL, buy: 5, sell: 3.55}
+    - {material: SULFUR_BRICKS, buy: 27, sell: 19.17}
+    - {material: SULFUR_BRICK_SLAB, buy: 14, sell: 9.94}
+    - {material: SULFUR_BRICK_STAIRS, buy: 19, sell: 13.49}
+    - {material: SULFUR_BRICK_WALL, buy: 14, sell: 9.94}
+    - {material: SULFUR_SLAB, buy: 12, sell: 8.52}
+    - {material: SULFUR_SPIKE, buy: 38, sell: 26.98}
+    - {material: SULFUR_STAIRS, buy: 17, sell: 12.07}
+    - {material: SULFUR_WALL, buy: 12, sell: 8.52}
+    - {material: TERRACOTTA, buy: 2.5, sell: 1.78}
+    - {material: WHITE_BED, buy: 12, sell: 8.52}
+    - {material: WHITE_CONCRETE, buy: 1.5, sell: 1.07}
+    - {material: WHITE_CONCRETE_POWDER, buy: 1.8, sell: 1.28}
+    - {material: WHITE_GLAZED_TERRACOTTA, buy: 4, sell: 2.84}
+    - {material: WHITE_TERRACOTTA, buy: 3, sell: 2.13}
+    - {material: WHITE_WOOL, buy: 5, sell: 3.55}
+    - {material: YELLOW_CONCRETE, buy: 1.5, sell: 1.07}
+    - {material: YELLOW_CONCRETE_POWDER, buy: 1.8, sell: 1.28}
+    - {material: YELLOW_GLAZED_TERRACOTTA, buy: 4, sell: 2.84}
+    - {material: YELLOW_TERRACOTTA, buy: 3, sell: 2.13}
+    - {material: YELLOW_WOOL, buy: 5, sell: 3.55}
+  pets:
+    name: '&dPets & Companions'
+    icon: AXOLOTL_SPAWN_EGG
+    slot: 11
+    items:
+    - material: PUFFERFISH
+      name: '&d&lglorp'
+      buy: 29999.99
+      id: glorp            # stable identity for purchase tracking
+      max-per-player: 1    # one purchase per player, forever
+      sell: 0
+      lore:
+      - '&7This hatches Glorp.'
+      - '&7Glorp is in the same family as the Axolotl, but is a rarer variant.'
+      - '&7Unlike axolotls, Glorps will never die, and will follow you and protect you.'
+      - '&7Glorp will also attack nearby monsters, and give you coal every 500 seconds.'
+      - '&7If you want to learn more about Glorp, ask Falsity.'
+      command:
+      - 'lp user {player} permission set mcpets.access.glorp true'
+      - 'mcpets spawn glorp {player} {checkPerm:false} -s'
+      - 'broadcast &d&l{player} &7has purchased a &d&lGlorp &7from the shop!'
+    - material: AXOLOTL_SPAWN_EGG
+      name: '&d&lVlorp'
+      buy: 5000
+      sell: 0
+      lore:
+      - '&7This gives you access to Vlorp.'
+      - '&7Vlorps are creatures that will follow you around. It gives you a chicken every 5 minutes, and you can sit on it and ride it. Angel came up with this idea.'
+      command:
+      - 'lp user {player} permission set mcpets.access.vlorp true'
+      - 'mcpets spawn vlorp {player} {checkPerm:false} -s'
+  paintings:
+    name: '&aPaintings'
+    icon: PAINTING
+    slot: 11
+    items:
+    - material: PAINTING
+      name: '&d&lChimpanzini Bananini (1x1)'
+      buy: 100
+      sell: 0
+      lore:
+      - 'Chimpanzini Bananini. The one and only.'
+      command:
+      - 'imageframe get Falsity:chimpanzini combined {player}'
+    - material: PAINTING
+      name: '&d&lCow (1x1)'
+      buy: 100
+      sell: 0
+      lore:
+      - 'Moo.'
+      command:
+      - 'imageframe get Falsity:cow combined {player}'
+    - material: PAINTING
+      name: '&d&lAnimated Cute Cat (1x1)'
+      buy: 200
+      sell: 0
+      lore:
+      - 'A cute cat. It moves!'
+      command:
+      - 'imageframe get Falsity:cuteCat1x1 combined {player}'
+    - material: PAINTING
+      name: '&d&lAnimated Cute Cat (2x2)'
+      buy: 800
+      sell: 0
+      lore:
+      - 'A cute cat. It moves! (The big version.)'
+      command:
+      - 'imageframe get Falsity:cuteCat2x2 combined {player}'
+    - material: PAINTING
+      name: '&d&lAnimated Racist Dog (1x2)'
+      buy: 400
+      sell: 0
+      lore:
+      - "A dog drowning a man. I can't tell if he is black or not so we will assume this is a racist dog."
+      command:
+      - 'imageframe get Falsity:dogDrown combined {player}'
+    - material: PAINTING
+      name: '&d&lSus Chair (1x2)'
+      buy: 200
+      sell: 0
+      lore:
+      - 'A very suspicious chair.'
+      command:
+      - 'imageframe get Falsity:susChair combined {player}'
+    - material: PAINTING
+      name: '&d&lGraduation Album Cover (2x2)'
+      buy: 400
+      sell: 0
+      lore:
+      - 'The iconic Kanye West Graduation album cover. This is peak Kanye in my opinion.'
+      command:
+      - 'imageframe get Falsity:graduation2x2 combined {player}'
+    - material: PAINTING
+      name: '&d&lIShowSpeed (1x1)'
+      buy: 100
+      sell: 0
+      lore:
+      - 'Never back down. Never give up.'
+      command:
+      - 'imageframe get Falsity:ishowspeed combined {player}'
+    - material: PAINTING
+      name: '&d&lKanye West (2x1)'
+      buy: 200
+      sell: 0
+      lore:
+      - 'Ye.'
+      command:
+      - 'imageframe get Falsity:kanyewest combined {player}'
+    - material: PAINTING
+      name: '&d&lCute Kirk (1x2)'
+      buy: 200
+      sell: 0
+      lore:
+      - 'So much kirk'
+      command:
+      - 'imageframe get Falsity:kirkCute combined {player}'
+    - material: PAINTING
+      name: '&d&lMagic School Bus (1x1)'
+      buy: 100
+      sell: 0
+      lore:
+      - "Mrs. Frizzle entered the O'Block."
+      command:
+      - 'imageframe get Falsity:magicBus1x1 combined {player}'
+    - material: PAINTING
+      name: '&d&lMagic School Bus (2x2)'
+      buy: 400
+      sell: 0
+      lore:
+      - "Mrs. Frizzle entered the O'Block."
+      command:
+      - 'imageframe get Falsity:magicBus2x2 combined {player}'
+    - material: PAINTING
+      name: '&d&lMedi (2x2)'
+      buy: 400
+      sell: 0
+      lore:
+      - 'big medi'
+      command:
+      - 'imageframe get Falsity:medi2x2 combined {player}'
+    - material: PAINTING
+      name: '&d&lMedi (1x1)'
+      buy: 100
+      sell: 0
+      lore:
+      - 'medi'
+      command:
+      - 'imageframe get Falsity:medi1x1 combined {player}'
+    - material: PAINTING
+      name: '&d&lSus Minion (1x1)'
+      buy: 100
+      sell: 0
+      lore:
+      - 'Banana.'
+      command:
+      - 'imageframe get Falsity:minion1x1 combined {player}'
+    - material: PAINTING
+      name: '&d&lSus Minion (2x2)'
+      buy: 400
+      sell: 0
+      lore:
+      - 'Banana.'
+      command:
+      - 'imageframe get Falsity:minion2x2 combined {player}'
+    - material: PAINTING
+      name: '&d&lNick Eh 30 (2x1)'
+      buy: 200
+      sell: 0
+      lore:
+      - 'This may or may not be a screenshot from his wholesome GTA 6 stream.'
+      command:
+      - 'imageframe get Falsity:nickEh30 combined {player}'
+    - material: PAINTING
+      name: '&d&lObunga (1x1)'
+      buy: 100
+      sell: 0
+      lore:
+      - 'Run.'
+      command:
+      - 'imageframe get Falsity:obunga1x1 combined {player}'
+    - material: PAINTING
+      name: '&d&lObunga (2x2)'
+      buy: 400
+      sell: 0
+      lore:
+      - 'Run. Faster.'
+      command:
+      - 'imageframe get Falsity:obunga2x2 combined {player}'
+    - material: PAINTING
+      name: '&d&lPeter Griffin (1x2)'
+      buy: 200
+      sell: 0
+      lore:
+      - "Shut up, Meg"
+      command:
+      - 'imageframe get Falsity:peterGriffin combined {player}'
+    - material: PAINTING
+      name: '&d&lPinhead (1x1)'
+      buy: 100
+      sell: 0
+      lore:
+      - 'PLEASE DO NOT BUY THIS, IT IS NOT WHAT YOU THINK'
+      command:
+      - 'imageframe get Falsity:pinhead1x1 combined {player}'
+    - material: PAINTING
+      name: '&d&lPinhead (2x2)'
+      buy: 400
+      sell: 0
+      lore:
+      - 'PLEASE DO NOT BUY THIS, IT IS NOT WHAT YOU THINK'
+      command:
+      - 'imageframe get Falsity:pinhead2x2 combined {player}'
+    - material: PAINTING
+      name: '&d&lRoblox Pumpkins (2x1)'
+      buy: 200
+      sell: 0
+      lore:
+      - 'robox punkons'
+      command:
+      - 'imageframe get Falsity:robloxPumpkins combined {player}'
+    - material: PAINTING
+      name: '&d&lShrek (1x2)'
+      buy: 200
+      sell: 0
+      lore:
+      - 'Somebody once told me...'
+      command:
+      - 'imageframe get Falsity:shrek combined {player}'
+    - material: PAINTING
+      name: '&d&lSus Guy (1x1)'
+      buy: 100
+      sell: 0
+      lore:
+      - 'Kinda sus.'
+      command:
+      - 'imageframe get Falsity:susGuy1x1 combined {player}'
+    - material: PAINTING
+      name: '&d&lSus Guy (2x2)'
+      buy: 400
+      sell: 0
+      lore:
+      - 'Very sus.'
+      command:
+      - 'imageframe get Falsity:susGuy2x2 combined {player}'
+    - material: PAINTING
+      name: '&d&lWise Mystical Tree (1x1)'
+      buy: 100
+      sell: 0
+      lore:
+      - 'This is the wise mystical tree. It is very wise..'
+      command:
+      - 'imageframe get Falsity:tree1x1 combined {player}'
+    - material: PAINTING
+      name: '&d&lWise Mystical Tree (2x2)'
+      buy: 400
+      sell: 0
+      lore:
+      - 'This is the bigger wise mystical tree. It is very wise.'
+      command:
+      - 'imageframe get Falsity:tree2x2 combined {player}'
+    - material: PAINTING
+      name: '&d&lHappy Guy (2x2)'
+      buy: 400
+      sell: 0
+      lore:
+      - 'He is happy.'
+      command:
+      - 'imageframe get Falsity:happyGuy2x2 combined {player}'
+    - material: PAINTING
+      name: '&d&lHappy Guy (1x1)'
+      buy: 100
+      sell: 0
+      lore:
+      - 'He is happy.'
+      command:
+      - 'imageframe get Falsity:happyGuy1x1 combined {player}'
+    - material: PAINTING
+      name: '&d&lGromit Mug (2x2)'
+      buy: 400
+      sell: 0
+      lore:
+      - 'The classic Gromit mug. But bigger.'
+      command:
+      - 'imageframe get Falsity:mug2x2 combined {player}'
+    - material: PAINTING
+      name: '&d&lGromit Mug (1x1)'
+      buy: 100
+      sell: 0
+      lore:
+      - 'The classic Gromit mug.'
+      command:
+      - 'imageframe get Falsity:mug1x1 combined {player}'
+    - material: PAINTING
+      name: '&d&lNerd (1x1)'
+      buy: 100
+      sell: 0
+      lore:
+      - 'nerd bird dird pird blurd pird'
+      command:
+      - 'imageframe get Falsity:nerd1x1 combined {player}'
+    - material: PAINTING
+      name: '&d&lNerd (2x2)'
+      buy: 400
+      sell: 0
+      lore:
+      - 'nerd nerd nerd nerd nerd nerd'
+      command:
+      - 'imageframe get Falsity:nerd2x2 combined {player}'
+    - material: PAINTING
+      name: '&d&lQuandale Dingle (1x1)'
+      buy: 100
+      sell: 0
+      lore:
+      - 'Quandale Dingle here.'
+      command:
+      - 'imageframe get Falsity:quandale1x1 combined {player}'
+    - material: PAINTING
+      name: '&d&lQuandale Dingle (2x2)'
+      buy: 400
+      sell: 0
+      lore:
+      - 'Quandale Dingle here. Again.'
+      command:
+      - 'imageframe get Falsity:quandale2x2 combined {player}'
+    - material: PAINTING
+      name: '&d&lKirk1 (2x1)'
+      buy: 200
+      sell: 0
+      lore:
+      - 'This is a mystery Kirk.'
+      command:
+      - 'imageframe get Falsity:kirk1 combined {player}'
+    - material: PAINTING
+      name: '&d&lKirk2 (1x2)'
+      buy: 200
+      sell: 0
+      lore:
+      - 'This is a mystery Kirk.'
+      command:
+      - 'imageframe get Falsity:kirk2 combined {player}'
+    - material: PAINTING
+      name: '&d&lSpongebob CD Player + Headphones Combo (1x1)'
+      buy: 100
+      sell: 0
+      lore:
+      - 'Peak music.'
+      command:
+      - 'imageframe get Falsity:music1x1 combined {player}'
+    - material: PAINTING
+      name: '&d&lSpongebob CD Player + Headphones Combo (2x2)'
+      buy: 400
+      sell: 0
+      lore:
+      - 'Peak music.'
+      command:
+      - 'imageframe get Falsity:music2x2 combined {player}'
+    - material: PAINTING
+      name: '&d&lMystery Painting (2x2)'
+      buy: 400
+      sell: 0
+      lore:
+      - '???'
+      command:
+      - 'imageframe get Falsity:toilet2x2 combined {player}'
+    - material: PAINTING
+      name: '&d&lYuno Miles Picture (2x2)'
+      buy: 400
+      sell: 0
+      lore:
+      - 'I guess you gotta buy it to see what it is.'
+      command:
+      - 'imageframe get Falsity:yuno2x2 combined {player}'
+    - material: PAINTING
+      name: '&d&lJohn Pork (1x1)'
+      buy: 100
+      sell: 0
+      lore:
+      - 'answer'
+      command:
+      - 'imageframe get Falsity:John1x1 combined {player}'
+    - material: PAINTING
+      name: '&d&lJohn Pork (2x2)'
+      buy: 400
+      sell: 0
+      lore:
+      - 'answer'
+      command:
+      - 'imageframe get Falsity:John2x2 combined {player}'
+    - material: PAINTING
+      name: '&d&lAdrian (1x1)'
+      buy: 100
+      sell: 0
+      lore:
+      - 'Adrian.'
+      command:
+      - 'imageframe get Falsity:adrian1x1 combined {player}'
+    - material: PAINTING
+      name: '&d&lAdrian (2x2)'
+      buy: 400
+      sell: 0
+      lore:
+      - 'Adrian. But bigger.'
+      command:
+      - 'imageframe get Falsity:adrian2x2 combined {player}'
+    - material: PAINTING
+      name: '&d&lKirkrian (1x1)'
+      buy: 100
+      sell: 0
+      lore:
+      - 'Kirkified Adrian.'
+      command:
+      - 'imageframe get Falsity:kirkrian1x1 combined {player}'
+    - material: PAINTING
+      name: '&d&lKirkrian (2x2)'
+      buy: 400
+      sell: 0
+      lore:
+      - 'Kirkified Adrian.'
+      command:
+      - 'imageframe get Falsity:kirkrian2x2 combined {player}'
+    - material: PAINTING
+      name: '&d&lLittle Kylan (1x1)'
+      buy: 100
+      sell: 0
+      lore:
+      - "Wow! He's so small!"
+      command:
+      - 'imageframe get Falsity:lilk1x1 combined {player}'
+    - material: PAINTING
+      name: '&d&lLittle Kylan (2x2)'
+      buy: 400
+      sell: 0
+      lore:
+      - "Wow! He's so small!"
+      command:
+      - 'imageframe get Falsity:lilk2x2 combined {player}'
+    - material: PAINTING
+      name: '&d&lPocket Fent (1x1)'
+      buy: 100
+      sell: 0
+      lore:
+      - "submitted by Kylan"
+      command:
+      - 'imageframe get Falsity:pocketfent1x1 combined {player}'
+    - material: PAINTING
+      name: '&d&lPocket Fent (2x2)'
+      buy: 400
+      sell: 0
+      lore:
+      - "submitted by Kylan"
+      command:
+      - 'imageframe get Falsity:pocketfent2x2 combined {player}'
+    - material: PAINTING
+      name: '&d&lAnimated Subway Surfers 90 seconds (1x1)'
+      buy: 200
+      sell: 0
+      lore:
+      - "peak youtube shorts brainrot"
+      command:
+      - 'imageframe get Falsity:subway1x1 combined {player}'
+    - material: PAINTING
+      name: '&d&lAnimated Subway Surfers 90 seconds (2x2)'
+      buy: 800
+      sell: 0
+      lore:
+      - "EVEN BIGGER peak youtube shorts brainrot"
+      command:
+      - 'imageframe get Falsity:subway2x2 combined {player}'
+    - material: PAINTING
+      name: '&d&lCute Spongebob Preppy Wallpaper For Upcoming Femboys (5x2)'
+      buy: 1000
+      sell: 0
+      lore:
+      - "Cute Spongebob Preppy Inspiring And Breathtaking Wallpaper For Upcoming Femboys, Dead People, And People Who Want To Be Crushed By A Christmas Tree (5x2)"
+      command:
+      - 'imageframe get Falsity:spongebobwp5x2 combined {player}'
+    - material: PAINTING
+      name: '&d&lCute Spongebob Preppy Wallpaper For Upcoming Femboys (4x2)'
+      buy: 800
+      sell: 0
+      lore:
+      - "Cute Spongebob Preppy Inspiring And Breathtaking Wallpaper For Upcoming Femboys, Dead People, And People Who Want To Be Crushed By A Christmas Tree (5x2)"
+      command:
+      - 'imageframe get Falsity:spongebobwp4x2 combined {player}'
+    - material: PAINTING
+      name: '&d&lPatrick But Sus (1x1)'
+      buy: 100
+      sell: 0
+      lore:
+      - "This is a picture of patrick star from SpongeBob SquarePants. He has some weird tube thing up his ass..."
+      command:
+      - 'imageframe get Falsity:patrick1x1 combined {player}'
+    - material: PAINTING
+      name: '&d&lPatrick But Sus (2x2)'
+      buy: 400
+      sell: 0
+      lore:
+      - "This is a picture of patrick star from SpongeBob SquarePants. He has some weird tube thing up his ass..."
+      command:
+      - 'imageframe get Falsity:patrick2x2 combined {player}'
+    - material: PAINTING
+      name: '&d&lAnimated Lincoln Logs (1x2)'
+      buy: 400
+      sell: 0
+      lore:
+      - "An exqusite image of Lincoln Logs. This is a 1x2 painting."
+      command:
+      - 'imageframe get Falsity:lincolnlogs combined {player}'
+    - material: PAINTING
+      name: '&d&lConfused Ye (1x1)'
+      buy: 100
+      sell: 0
+      lore:
+      - 'He is very confused.'
+      command:
+      - 'imageframe get Falsity:confusedye1x1 combined {player}'
+    - material: PAINTING
+      name: '&d&lConfused Ye (2x2)'
+      buy: 400
+      sell: 0
+      lore:
+      - 'Still confused. Just bigger.'
+      command:
+      - 'imageframe get Falsity:confusedye2x2 combined {player}'
+    - material: PAINTING
+      name: '&d&lFine Ye (1x1)'
+      buy: 100
+      sell: 0
+      lore:
+      - "He's fine. Everything's fine."
+      command:
+      - 'imageframe get Falsity:finekanye1x1 combined {player}'
+    - material: PAINTING
+      name: '&d&lFine Ye (2x2)'
+      buy: 400
+      sell: 0
+      lore:
+      - "He's fine. Everything's fine. Just bigger."
+      command:
+      - 'imageframe get Falsity:finekanye2x2 combined {player}'
+    - material: PAINTING
+      name: '&d&lHappy Ye (1x1)'
+      buy: 100
+      sell: 0
+      lore:
+      - 'He is happy.'
+      command:
+      - 'imageframe get Falsity:happykanye1x1 combined {player}'
+    - material: PAINTING
+      name: '&d&lHappy Ye (2x2)'
+      buy: 400
+      sell: 0
+      lore:
+      - 'He is very happy.'
+      command:
+      - 'imageframe get Falsity:happykanye2x2 combined {player}'
+    - material: PAINTING
+      name: '&d&lHello Kitty Ye (1x1)'
+      buy: 100
+      sell: 0
+      lore:
+      - 'Hello Kitty Ye.'
+      command:
+      - 'imageframe get Falsity:hellokanye1x1 combined {player}'
+    - material: PAINTING
+      name: '&d&lHello Kitty Ye (2x2)'
+      buy: 400
+      sell: 0
+      lore:
+      - 'Hello Kitty Ye. But bigger.'
+      command:
+      - 'imageframe get Falsity:hellokanye2x2 combined {player}'
+    - material: PAINTING
+      name: '&d&lMad Ye (1x1)'
+      buy: 100
+      sell: 0
+      lore:
+      - 'He is not happy.'
+      command:
+      - 'imageframe get Falsity:madkanye1x1 combined {player}'
+    - material: PAINTING
+      name: '&d&lPing Pong Ye (2x2)'
+      buy: 400
+      sell: 0
+      lore:
+      - "I'm nice at ping pong."
+      command:
+      - 'imageframe get Falsity:pingpong2x2 combined {player}'
+    - material: PAINTING
+      name: '&d&lTalking Ye (3x2)'
+      buy: 600
+      sell: 0
+      lore:
+      - 'He has a lot to say.'
+      command:
+      - 'imageframe get Falsity:talkingye3x2 combined {player}'
+    - material: PAINTING
+      name: '&d&lThe College Kirkout (1x1)'
+      buy: 100
+      sell: 0
+      lore:
+      - 'He dropped out. Of college.'
+      command:
+      - 'imageframe get Falsity:collegekirkout1x1 combined {player}'
+    - material: PAINTING
+      name: '&d&lThe College Kirkout (2x2)'
+      buy: 400
+      sell: 0
+      lore:
+      - 'The iconic album cover. Kirkified.'
+      command:
+      - 'imageframe get Falsity:collegekirkout2x2 combined {player}'
+    - material: PAINTING
+      name: '&d&lYe Tweet 1 (1x1)'
+      buy: 100
+      sell: 0
+      lore:
+      - "I can't finish the album because there's a bee in the studio."
+      command:
+      - 'imageframe get Falsity:1yetweet1x1 combined {player}'
+    - material: PAINTING
+      name: '&d&lYe Tweet 2 (1x1)'
+      buy: 100
+      sell: 0
+      lore:
+      - 'naps are awesome'
+      command:
+      - 'imageframe get Falsity:2yetweet1x1 combined {player}'
+    - material: PAINTING
+      name: '&d&lKing Ye (1x2)'
+      buy: 200
+      sell: 0
+      lore:
+      - 'All hail the king.'
+      command:
+      - 'imageframe get Falsity:kingye1x2 combined {player}'
+    - material: PAINTING
+      name: '&d&lMinion Ye (1x1)'
+      buy: 100
+      sell: 0
+      lore:
+      - "Minye"
+      command:
+      - 'imageframe get Falsity:minye1x1 combined {player}'
+    - material: PAINTING
+      name: '&d&lMinion Ye (2x2)'
+      buy: 400
+      sell: 0
+      lore:
+      - "Minye"
+      command:
+      - 'imageframe get Falsity:minye2x2 combined {player}'
+    - material: PAINTING
+      name: '&d&lOne Eye Ye (1x1)'
+      buy: 100
+      sell: 0
+      lore:
+      - 'He got one eye'
+      command:
+      - 'imageframe get Falsity:uniye1x1 combined {player}'
+    - material: PAINTING
+      name: '&d&lOne Eye Ye (2x2)'
+      buy: 400
+      sell: 0
+      lore:
+      - 'He got one eye'
+      command:
+      - 'imageframe get Falsity:uniye2x2 combined {player}'
+  gambling:
+    name: '&cGambling'
+    icon: DIAMOND
+    slot: 15
+    items:
+    - material: PAPER
+      id: mystery-jackpot-ticket
+      name: '&c&lMYSTERY JACKPOT TICKET'
+      buy: 50
+      lore:
+      - '&71% CHANCE TO WIN THE WHOLE ENTIRE JACKPOT! THIS OFFER IS LIMITED TIME ONLY!!!'
+      gambling:
+        type: jackpot
+        win-chance: 1
+        jackpot: 200
+        increase-per-purchase: true
+        increase-amount: 10
+    - material: AMETHYST_SHARD
+      id: spin-for-netherite
+      name: '&d&lSPIN FOR NETHERITE!!!'
+      lore: 
+      - '&71% CHANCE TO WIN THE NETHERITE INGOT!!! ACT NOW!!!'
+      buy: 10
+      gambling:
+        type: random
+        roll-seconds: 10
+        use-percentages: true
+        items:
+        - {material: NETHERITE_INGOT, chance: 1}
+        - {material: POISONOUS_POTATO, chance: 99}
+    - material: COOKED_BEEF
+      id: fatass-spin
+      name: '&d&lFATASS SPIN!!!'
+      lore:
+      - '&71% SPIN FOR FOOD!!!'
+      buy: 1
+      gambling:
+        type: random
+        roll-seconds: 5
+        use-percentages: true
+        items:
+        - {material: COOKED_CHICKEN, chance: 5}
+        - {material: POISONOUS_POTATO, chance: 9}
+        - {material: COOKED_BEEF, chance: 8}
+        - {material: COOKED_PORKCHOP, chance: 5}
+        - {material: COOKED_MUTTON, chance: 5}
+        - {material: COOKED_RABBIT, chance: 5}
+        - {material: COOKED_COD, chance: 4}
+        - {material: COOKED_SALMON, chance: 5}
+        - {material: BAKED_POTATO, chance: 7}
+        - {material: PUFFERFISH, chance: 6}
+        - {material: TROPICAL_FISH, chance: 5}
+        - {material: ROTTEN_FLESH, chance: 5}
+    - material: PAPER
+      id: gangsta-jackpot
+      name: "&c&lPOOR GANGSTA'S JACKPOT TICKET"
+      buy: 2
+      lore:
+      - '&72% CHANCE TO WIN THE WHOLE ENTIRE JACKPOT! LIMITED TO TRUE GANGSTAS ONLY!!!'
+      gambling:
+        type: jackpot
+        win-chance: 2
+        jackpot: 20
+        increase-per-purchase: true
+        increase-amount: 1
+    - material: BARRIER
+      id: sus-roll
+      name: '&5&lSUS Roll'
+      buy: 40
+      sell: 0
+      lore:
+      - '&7This is the only way to obtain exclusive items that cannot '
+      - '&7be obtained in survival. Some are odd, and some are used specifically for building. If you do not know what '
+      - '&7the item you got actually does, you can ask Falsity for more information.'
+      - '&7Some of these items also cannot be reclaimed, so be careful!'
+      gambling:
+        type: random
+        roll-seconds: 2
+        use-percentages: false
+        items:
+        - command: 'give {player} minecraft:light[block_state={level:"10"}]'
+          display: LANTERN
+          name: '&d&lLight Level 10'
+        - command: 'give {player} minecraft:light[block_state={level:"11"}]'
+          display: LANTERN
+          name: '&d&lLight Level 11'
+        - command: 'give {player} minecraft:light[block_state={level:"12"}]'
+          display: LANTERN
+          name: '&d&lLight Level 12'
+        - command: 'give {player} minecraft:light[block_state={level:"13"}]'
+          display: LANTERN
+          name: '&d&lLight Level 13'
+        - command: 'give {player} minecraft:light[block_state={level:"14"}]'
+          display: LANTERN
+          name: '&d&lLight Level 14'
+        - command: 'give {player} minecraft:light[block_state={level:"15"}]'
+          display: LANTERN
+          name: '&d&lLight Level 15'
+        - command: 'give {player} minecraft:petrified_oak_slab'
+          display: OAK_SLAB
+          name: '&d&lPetrified Oak Slab'
+        - command: 'give {player} minecraft:knowledge_book'
+          display: KNOWLEDGE_BOOK
+          name: '&d&lKnowledge Book'
+        - command: 'give {player} minecraft:infested_stone'
+          display: INFESTED_STONE
+          name: '&d&lInfested Stone'
+        - command: 'give {player} minecraft:infested_cobblestone'
+          display: INFESTED_COBBLESTONE
+          name: '&d&lInfested Cobblestone'
+        - command: 'give {player} minecraft:infested_stone_bricks'
+          display: INFESTED_STONE_BRICKS
+          name: '&d&lInfested Stone Bricks'
+        - command: 'give {player} minecraft:infested_mossy_stone_bricks'
+          display: INFESTED_MOSSY_STONE_BRICKS
+          name: '&d&lInfested Mossy Stone Bricks'
+        - command: 'give {player} minecraft:infested_cracked_stone_bricks'
+          display: INFESTED_CRACKED_STONE_BRICKS
+          name: '&d&lInfested Cracked Stone Bricks'
+        - command: 'give {player} minecraft:infested_chiseled_stone_bricks'
+          display: INFESTED_CHISELED_STONE_BRICKS
+          name: '&d&lInfested Chiseled Stone Bricks'
+        - command: 'give {player} minecraft:infested_deepslate'
+          display: INFESTED_DEEPSLATE
+          name: '&d&lInfested Deepslate'
+        - command: 'give {player} minecraft:potion'
+          display: POTION
+          name: '&d&lUncraftable Potion'
+        - command: 'give {player} minecraft:splash_potion'
+          display: SPLASH_POTION
+          name: '&d&lUncraftable Splash Potion'
+        - command: 'give {player} minecraft:lingering_potion'
+          display: LINGERING_POTION
+          name: '&d&lUncraftable Lingering Potion'
+        - command: 'give {player} minecraft:tipped_arrow'
+          display: TIPPED_ARROW
+          name: '&d&lUncraftable Tipped Arrow'
+        - command: 
+          - 'summon mannequin ~ ~ ~ {hidden_layers:[hat],profile:{model:wide},Health:100,CanPickUpLoot:1b,attributes:[{id:max_health,base:100f}]}'
+          - 'tp @e[type=mannequin,limit=1,sort=nearest] {player}'
+          display: MANNEQUIN
+          name: '&d&lMannequin Entity'
+        - command: 'diargi {player}'
+          display: DIRT
+          name: '&d&lDirt Armor'
+        - command: 'cursedfurnace {player}'
+          display: FURNACE
+          name: '&d&lFurnace'
+        - command: 'givebedhead {player}'
+          display: RED_BED
+          name: '&d&lRed Bed'
+        - command: 'givedoorhalf {player}'
+          display: OAK_DOOR
+          name: '&d&lOak Door'
+        - command: 'givefalsetotem {player}'
+          display: TOTEM_OF_UNDYING
+          name: '&d&lTotem of Undying'
+        - command: 'givepistonhead {player}'
+          display: PISTON
+          name: '&d&lPiston'
+        - command: 'giveweaksword {player}'
+          display: NETHERITE_SWORD
+          name: "Netherite Sword"
+  audio:
+    name: '&cVinyl Discs'
+    icon: MUSIC_DISC_PIGSTEP
+    slot: 17
+    items:
+      - material: MUSIC_DISC_13
+        name: "&d&l24K Magic - Bruno Mars"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} bruno_mars_24k_magic_official_music_video'
+      - material: MUSIC_DISC_CAT
+        name: "&d&l7 Years - Lukas Graham"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} lukas_graham_7_years_official_music_video'
+      - material: MUSIC_DISC_BLOCKS
+        name: "&d&l90210 - Travis Scott feat. Kacy Hill"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} 90210'
+      - material: MUSIC_DISC_CHIRP
+        name: "&d&lAll of the Lights - Kanye West feat. Rihanna"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} all_of_the_lights'
+      - material: MUSIC_DISC_FAR
+        name: "&d&lAnimals - Maroon 5"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} maroon_5_animals_lyrics'
+      - material: MUSIC_DISC_MALL
+        name: "&d&lAstronomia (2K19 Radio Edit) - Tony Igy & VIZE"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} astronomia_2k19_radio_edit'
+      - material: MUSIC_DISC_MELLOHI
+        name: "&d&lBaby I'm Yours - Breakbot feat. Irfane"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} breakbot_baby_im_yours_feat_irfane_official_video'
+      - material: MUSIC_DISC_STAL
+        name: "&d&lBasement Jack - Steve Lacy"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} basement_jack'
+      - material: MUSIC_DISC_STRAD
+        name: "&d&lBest Friends - The Weeknd"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} best_friends'
+      - material: MUSIC_DISC_WARD
+        name: "&d&lBurn This Shit Down - Travis Scott"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} burn_this_shit_down_from_gtavi_the_album'
+      - material: MUSIC_DISC_11
+        name: "&d&lBUTTERFLY EFFECT - Travis Scott"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} butterfly_effect'
+      - material: MUSIC_DISC_WAIT
+        name: "&d&lCan't Feel My Face - The Weeknd"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} the_weeknd_can_t_feel_my_face_official_audio'
+      - material: MUSIC_DISC_PIGSTEP
+        name: "&d&lCasin - glue70"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} casin'
+      - material: MUSIC_DISC_OTHERSIDE
+        name: "&d&lCry For Me - The Weeknd"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} the_weeknd_cry_for_me_official_music_video'
+      - material: MUSIC_DISC_5
+        name: "&d&lDead Fresh - Unknown Artist"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} dead_fresh'
+      - material: MUSIC_DISC_RELIC
+        name: "&d&lDevil in a New Dress - Kanye West feat. Rick Ross"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} devil_in_a_new_dress'
+      - material: MUSIC_DISC_BOUNCE
+        name: "&d&lDon't Let Me Down - The Chainsmokers feat. Daya"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} the_chainsmokers_dont_let_me_down_official_video_ft_daya'
+      - material: MUSIC_DISC_13
+        name: "&d&lEarned It - The Weeknd"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} the_weeknd_earned_it_from_fifty_shades_of_grey_official_lyric_video'
+      - material: MUSIC_DISC_CAT
+        name: "&d&lFair Trade - Drake feat. Travis Scott"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} fair_trade'
+      - material: MUSIC_DISC_BLOCKS
+        name: "&d&lFamous - Kanye West"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} famous'
+      - material: MUSIC_DISC_CHIRP
+        name: "&d&lGangsta Rap - Rudolf Czerwononosy"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} gangsta_rap'
+      - material: MUSIC_DISC_FAR
+        name: "&d&lGo Easy - Dua Lipa"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} dua_lipa_go_easy_from_grand_theft_auto_vi_the_album'
+      - material: MUSIC_DISC_MALL
+        name: "&d&lGod's Plan - Drake"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} gods_plan'
+      - material: MUSIC_DISC_MELLOHI
+        name: "&d&lGold Digger - Kanye West feat. Jamie Foxx"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} gold_digger'
+      - material: MUSIC_DISC_STAL
+        name: "&d&lGood Morning - Kanye West"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} good_morning'
+      - material: MUSIC_DISC_STRAD
+        name: "&d&lGoodbyes - Post Malone feat. Young Thug"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} goodbyes'
+      - material: MUSIC_DISC_WARD
+        name: "&d&lGrilled Cheese Obama Sandwich - Typo Joe"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} grilled_cheese_obama_sandwich_the_full_version'
+      - material: MUSIC_DISC_11
+        name: "&d&lHeartless - Kanye West"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} heartless'
+      - material: MUSIC_DISC_WAIT
+        name: "&d&lHeathens - twenty one pilots"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} twenty_one_pilots_heathens_lyrics'
+      - material: MUSIC_DISC_PIGSTEP
+        name: "&d&lHere We Go\u2026 Again - The Weeknd feat. Tyler, The Creator"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} the_weeknd_ft_tyler_the_creator_here_we_go_again_lyrics'
+      - material: MUSIC_DISC_OTHERSIDE
+        name: "&d&lHey, Soul Sister - Train"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} train_hey_soul_sister_official_video'
+      - material: MUSIC_DISC_5
+        name: "&d&lHighest in the Room - Travis Scott"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} highest_in_the_room'
+      - material: MUSIC_DISC_RELIC
+        name: "&d&lHold On, We're Going Home - Drake feat. Majid Jordan"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} hold_on_were_going_home'
+      - material: MUSIC_DISC_BOUNCE
+        name: "&d&lHollywood's Bleeding - Post Malone"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} hollywood_s_bleeding'
+      - material: MUSIC_DISC_13
+        name: "&d&lHong Kong - The Weeknd feat. Faye Wong"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} the_weeknd_hong_kong_feat_official_music_video'
+      - material: MUSIC_DISC_CAT
+        name: "&d&lHow Do I Make You Love Me? - The Weeknd"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} the_weeknd_how_do_i_make_you_love_me_audio'
+      - material: MUSIC_DISC_BLOCKS
+        name: "&d&lI Feel It Coming - The Weeknd feat. Daft Punk"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} i_feel_it_coming'
+      - material: MUSIC_DISC_CHIRP
+        name: "&d&lI Love U, I Hate U - Playboi Carti"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} iloveuihateu'
+      - material: MUSIC_DISC_FAR
+        name: "&d&lIs It Cool? - Steve Lacy feat. SZA"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} is_it_cool'
+      - material: MUSIC_DISC_MALL
+        name: "&d&lIssues - Baby Keem"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} issues'
+      - material: MUSIC_DISC_MELLOHI
+        name: "&d&lIvy - Frank Ocean"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} ivy'
+      - material: MUSIC_DISC_STAL
+        name: "&d&lLift Yourself - Kanye West"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} lift_yourself'
+      - material: MUSIC_DISC_STRAD
+        name: "&d&lMaps - Maroon 5"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} maroon_5_maps_lyric_video'
+      - material: MUSIC_DISC_WARD
+        name: "&d&lMillion Dollar Baby - Tommy Richman"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} million_dollar_baby'
+      - material: MUSIC_DISC_11
+        name: "&d&lMr. Brightside - The Killers"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} the_killers'
+      - material: MUSIC_DISC_WAIT
+        name: "&d&lNew Slaves - Kanye West"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} new_slaves'
+      - material: MUSIC_DISC_PIGSTEP
+        name: "&d&lNice for What - Drake"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} nice_for_what'
+      - material: MUSIC_DISC_OTHERSIDE
+        name: "&d&lNiggas in Paris - Kanye West & Jay-Z"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} niggas_in_paris'
+      - material: MUSIC_DISC_5
+        name: "&d&lNOBLE - F3miii feat. The Kid LAROI"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} f3miii_noble_with_the_kid_laroi'
+      - material: MUSIC_DISC_RELIC
+        name: "&d&lPray For Me - The Weeknd & Kendrick Lamar"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} pray_for_me'
+      - material: MUSIC_DISC_BOUNCE
+        name: "&d&lPursuit of Happiness (Nightmare) - Kid Cudi, MGMT & Ratatat"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} pursuit_of_happiness_nightmare'
+      - material: MUSIC_DISC_13
+        name: "&d&lReindeer Ran Over My Granny - Unknown Artist"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} reindeer_ran_over_my_granny'
+      - material: MUSIC_DISC_CAT
+        name: "&d&lReplay - Iyaz feat. Flo Rida"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} replay_feat_flo_rida'
+      - material: MUSIC_DISC_BLOCKS
+        name: "&d&lSacrifice - The Weeknd"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} the_weeknd_sacrifice_audio'
+      - material: MUSIC_DISC_CHIRP
+        name: "&d&lSay You Won't Let Go - James Arthur"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} james_arthur_say_you_wont_let_go'
+      - material: MUSIC_DISC_FAR
+        name: "&d&lScars - Baby Keem"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} scars'
+      - material: MUSIC_DISC_MALL
+        name: "&d&lSee You Again - Tyler, The Creator feat. Kali Uchis"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} see_you_again'
+      - material: MUSIC_DISC_MELLOHI
+        name: "&d&lSee You Again - Wiz Khalifa feat. Charlie Puth"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} wiz_khalifa_see_you_again_ft_charlie_puth_official_video_furious_7_soundtrack'
+      - material: MUSIC_DISC_STAL
+        name: "&d&lSh-Boom - The Chords"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} sh_boom'
+      - material: MUSIC_DISC_STRAD
+        name: "&d&lSICKO MODE - Travis Scott"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} sicko_mode'
+      - material: MUSIC_DISC_WARD
+        name: "&d&lStarboy - The Weeknd feat. Daft Punk"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} the_weeknd_starboy_audio_ft_daft_punk'
+      - material: MUSIC_DISC_11
+        name: "&d&lStart Me Up - The Rolling Stones"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} start_me_up_remastered_2009'
+      - material: MUSIC_DISC_WAIT
+        name: "&d&lStronger - Kanye West"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} stronger'
+      - material: MUSIC_DISC_PIGSTEP
+        name: "&d&lThe Banjo Beat - Ricky Desktop"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} ricky_desktop_the_banjo_beat_official_audio'
+      - material: MUSIC_DISC_OTHERSIDE
+        name: "&d&lTimber - Pitbull feat. Ke$ha"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} pitbull_timber_lyrics_ft_keha'
+      - material: MUSIC_DISC_5
+        name: "&d&lTimeless - The Weeknd & Playboi Carti"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} timeless'
+      - material: MUSIC_DISC_RELIC
+        name: "&d&lTouch the Sky - Kanye West"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} touch_the_sky'
+      - material: MUSIC_DISC_BOUNCE
+        name: "&d&lTuesday - ILoveMakonnen feat. Drake"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} tuesday_feat_drake'
+      - material: MUSIC_DISC_13
+        name: "&d&lTunak Tunak Tun - Daler Mehndi"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} daler_mehndi_tunak_tunak_tun_remastered_hd'
+      - material: MUSIC_DISC_CAT
+        name: "&d&lwokeuplikethis* - Playboi Carti feat. Lil Uzi Vert"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} wokeuplikethis'
+      - material: MUSIC_DISC_BLOCKS
+        name: "&d&lYou Gotta Move - Mississippi Fred McDowell"
+        buy: 300
+        sell: 0
+        lore:
+        - "&7Click to buy the record."
+        - "&7Put it in a jukebox to play it."
+        command:
+        - 'jukeboxextendedreborn:discgive {player} mississippi_fred_mcdowell_you_gotta_move'

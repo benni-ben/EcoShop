@@ -1,0 +1,126 @@
+# ============================================================
+#  EcoShop configuration
+# ============================================================
+
+currency:
+  # Symbol shown before amounts.
+  symbol: "$"
+  # Balance brand-new players start with.
+  starting-balance: 100.0
+
+pay:
+  # Smallest amount that can be sent with /pay.
+  min-amount: 0.01
+
+shop:
+  # Title of the main shop menu (supports & color codes).
+  title: "&8Shop"
+  # Show a clickable preview of prices in the item lore.
+  show-prices-in-lore: true
+
+# Title of the /sell drop-in menu.
+sell-menu:
+  title: "&8Sell Items"
+
+# Number of entries shown by /baltop.
+baltop-size: 10
+
+# ------------------------------------------------------------
+# Money leaderboard broadcast (v1.9.0)
+# ------------------------------------------------------------
+# Periodically announce the richest players in chat.
+leaderboard:
+  # Minutes between broadcasts. Default 60 = once an hour.
+  # Set to 0 to disable the broadcast completely.
+  interval-minutes: 60
+  # How many players the broadcast shows (falls back to baltop-size).
+  size: 10
+  # Skip the broadcast while nobody is online (quiet empty servers).
+  # /ecoshop top ignores this and always broadcasts.
+  require-players: true
+
+# ------------------------------------------------------------
+# Sell statistics (/sellstats, v1.10.0)
+# ------------------------------------------------------------
+# What a player has been selling recently and what has made them
+# the most money.
+sellstats:
+  # How many days a sale counts as "recent".
+  recent-days: 7
+  # How many recent sales are listed.
+  recent-count: 8
+  # How many top earners are listed.
+  top-count: 5
+
+# ------------------------------------------------------------
+# Messages. Supports & color codes and simple placeholders
+# like {amount}, {player}, {item}, {balance}.
+# ------------------------------------------------------------
+messages:
+  prefix: "&8[&6Shop&8] &r"
+  no-permission: "&cYou don't have permission to do that."
+  players-only: "&cOnly players can use this command."
+  player-not-found: "&cPlayer &f{player} &cwas not found."
+  invalid-amount: "&cInvalid amount: &f{amount}&c."
+  not-enough-money: "&cYou need &f{amount} &cbut only have &f{balance}&c."
+  balance-own: "&aYour balance: &f{balance}"
+  balance-other: "&a{player}'s balance: &f{balance}"
+  pay-self: "&cYou cannot pay yourself."
+  pay-sent: "&aYou sent &f{amount} &ato &f{player}&a. New balance: &f{balance}"
+  pay-received: "&aYou received &f{amount} &afrom &f{player}&a. New balance: &f{balance}"
+  buy-success: "&aBought &f{count} x {item} &afor &f{amount}&a. Balance: &f{balance}"
+  sell-success: "&aSold &f{count} x {item} &afor &f{amount}&a. Balance: &f{balance}"
+  cannot-buy-item: "&cThis item cannot be bought."
+  cannot-sell-item: "&cThis item cannot be sold."
+  nothing-to-sell: "&cYou have nothing that can be sold."
+  nothing-in-hand: "&cYou are not holding an item."
+  inventory-full: "&cYour inventory is full - nothing was bought."
+  shop-item-not-found: "&cThat item is not in the shop."
+  category-not-found: "&cUnknown category: &f{category}&c. Try &f/shop&c."
+  item-not-in-shop: "&c{item} &cis not for sale in the shop."
+  reloaded: "&aEcoShop configuration reloaded."
+  # --- Purchase limits (command entries with max-per-player) ---
+  already-owned: "&cYou already own &f{item}&c - you cannot buy it again."
+  baltop-header: "&6--- Balance Top ---"
+  baltop-entry: "&e#{rank} &f{player} &7- &a{balance}"
+  baltop-empty: "&7No balances recorded yet."
+  # --- Money leaderboard broadcast (interval set above) ---
+  leaderboard-header: "&8&m                    &r &6&lMoney Leaderboard &r&8&m                    &r"
+  leaderboard-first: "&6&l#1  &f{player} &8- &6&l{balance}"
+  leaderboard-second: "&7&l#2  &f{player} &8- &f&l{balance}"
+  leaderboard-third: "&c&l#3  &f{player} &8- &c&l{balance}"
+  leaderboard-entry: "&e#{rank} &f{player} &8- &a{balance}"
+  leaderboard-footer: "&8&m                    &r &7Next leaderboard in &f{next} &8&m                    &r"
+  leaderboard-empty: "&7No balances recorded yet."
+  # --- Sell statistics (/sellstats) ---
+  sellstats-header: "&8&m              &r &6&lSell Stats: &f{player} &r&8&m              &r"
+  sellstats-summary: "&7Earned in total: &a{earned} &7from &f{units} &7items sold"
+  sellstats-top-header: "&6Top earners (all time):"
+  sellstats-top-entry: "&e#{rank} &f{item} &7- &a{earned} &7({units} sold)"
+  sellstats-recent-header: "&6Recent sales (last {days} days):"
+  sellstats-recent-entry: "&7{units} x {item} &8+&a{amount} &8- &7{time}"
+  sellstats-empty: "&7Nothing sold yet. Sell something with &f/sell &7or &f/sellall&7!"
+  # --- Sell menu (/sell) ---
+  sell-menu-open: "&6Drop the items you want to sell into the menu, then close it."
+  sell-menu-sold: "&aSold &f{count} &aitems for &f{amount}&a. Balance: &f{balance}"
+  sell-menu-empty: "&cThe sell menu was empty - nothing was sold."
+  sell-menu-returned: "&e{count} item(s) could not be sold and were given back."
+  # --- Custom trade amounts (chat input) ---
+  amount-prompt: "&eType how many you want to {action} in chat, or type &fcancel &eto abort."
+  amount-cancelled: "&eTrade cancelled."
+  amount-invalid: "&c'{input}' is not a valid amount. Trade cancelled."
+  # --- Enchanted books ---
+  books-gui-only: "&cEnchanted books are traded in the shop menu (&f/shop &8&c- Enchanting&c)."
+  # --- Admin money commands (/ecoshop give|take|set|balance) ---
+  admin-give: "&aGave &f{amount} &ato &f{player}&a. New balance: &f{balance}"
+  admin-take: "&aTook &f{amount} &afrom &f{player}&a. New balance: &f{balance}"
+  admin-set: "&aSet &f{player}&a's balance to &f{balance}"
+  admin-balance: "&a{player}'s balance: &f{balance}"
+  admin-unknown-player: "&cPlayer &f{player} &chas never joined the server."
+  admin-invalid-amount: "&cInvalid amount: &f{amount}&c."
+  # --- Gambling (v1.7.0) ---
+  gambling-roll-in-progress: "&cYour spin is still going - wait for it to finish!"
+  jackpot-win: "&6&lJACKPOT! &aYou won &f{amount}&a! The jackpot resets to &f{reset}&a."
+  jackpot-lose: "&cNo luck this time! The jackpot is now &f{amount}&c. Next ticket could be yours..."
+  jackpot-broadcast: "&6&l{player} &ejust hit the JACKPOT and won &6&l{amount}&e!"
+  roll-win: "&dYou rolled... &f{item}&d!"

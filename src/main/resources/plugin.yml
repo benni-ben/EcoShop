@@ -1,0 +1,57 @@
+name: EcoShop
+version: 1.10.1
+main: dev.ecoshop.EcoShopPlugin
+api-version: '26.2'
+description: Lightweight economy - GUI item shop (incl. enchanted books), sell menu, buy/sell commands, player payments, balance top, sell stats and admin money commands.
+author: Z.ai
+website: https://papermc.io
+
+commands:
+  shop:
+    description: Open the item shop or buy/sell by command.
+    usage: /shop [category] | /shop buy <item> [amount] | /shop sell <item|hand|all> [amount]
+    aliases: [store, market]
+    permission: ecoshop.use
+  sell:
+    description: Open the drop-in sell menu - items placed inside are sold on close.
+    usage: /sell
+    permission: ecoshop.use
+  balance:
+    description: Show your (or another player's) balance.
+    usage: /balance [player]
+    aliases: [bal, money]
+    permission: ecoshop.use
+  pay:
+    description: Send money to another player.
+    usage: /pay <player> <amount>
+    permission: ecoshop.use
+  baltop:
+    description: Show the richest players.
+    usage: /baltop
+    aliases: [balancetop, rich]
+    permission: ecoshop.use
+  sellall:
+    description: Sell every sellable item in your inventory.
+    usage: /sellall [item]
+    permission: ecoshop.use
+  sellhand:
+    description: Sell the item stack in your hand.
+    usage: /sellhand [amount]
+    permission: ecoshop.use
+  sellstats:
+    description: Show what a player has been selling recently and their top earners.
+    usage: /sellstats [player]
+    aliases: [sales, sold]
+    permission: ecoshop.use
+  ecoshop:
+    description: EcoShop admin commands (reload, give/take/set/balance).
+    usage: /ecoshop reload | /ecoshop give|take|set <player> <amount> | /ecoshop balance <player> | /ecoshop top
+    permission: ecoshop.admin
+
+permissions:
+  ecoshop.use:
+    description: Access to shop, sell, balance, pay, baltop, sellstats and selling commands.
+    default: true
+  ecoshop.admin:
+    description: Access to /ecoshop admin commands (reload, give, take, set, balance).
+    default: op
