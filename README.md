@@ -1,6 +1,6 @@
 # EcoShop
 
-EcoShop is a static shop plugin with built-in SQLite, made for 26.2 and tested with Eaglercraft and Paper. It features admin commands, player money sending, custom shop events, gambling, money leaderboards (can be sent every x minutes), and an interactive shop GUI.
+EcoShop is a static shop plugin with built-in SQLite, made for 26.2 and tested with Eaglercraft and Paper. It features admin commands, player money sending, custom shop events, gambling, money leaderboards (can be sent every x minutes), and an interactive shop GUI. GLM 5.3 was used to generate the majority of the code in this project. Testing, features, ideas, and the technical plan for the project were still made by me.
 
 ## Basic Usage
 
